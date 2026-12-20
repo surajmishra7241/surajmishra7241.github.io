@@ -285,17 +285,16 @@ def home(games):
 
 
 NIGHTMARKET = dict(
-    slug="nightmarkettycoon", name="Night Market Tycoon",
-    tagline="Turn one glowing street stall into the busiest night-market food empire in Saffron Bay.",
-    about="""<p>Cook street noodles, tomato soup, steamed dumplings and festival skewers, carry towering stacks to the
-counter, collect the cash and build your tiny Ember Stall into a bustling lantern-lit restaurant. Hire crew, open new
-rooms, upgrade your cookers and keep the queue happy. Play alone or with up to four friends on one device with
-controllers.</p>
-<p><b>Free to play. Works offline. Local co-op. No account.</b></p>""",
+    slug="nightmarkettycoon", name="Restaurant Simulator 3D: Chef",
+    tagline="Turn one street stall into the busiest restaurant in Saffron Bay.",
+    about="""<p>Cook noodles, soups, dumplings and skewers, carry towering stacks to the counter, collect the cash and grow
+your tiny stall into a bustling restaurant with booths, a café and a VIP lounge. Hire crew, open new rooms, upgrade your
+cookers to level 50 and keep the queue happy.</p>
+<p><b>Free to play. Works offline. No account.</b> On iPhone, iPad, Mac and Android.</p>""",
     kids=False, products=[],
 )
-NMT_UPDATED = "25 October 2026"
-NMT_PRIVACY_UPDATED = "14 November 2026"   # ads, purchases, age question, tracking prompt (version 1.2)
+NMT_UPDATED = "20 December 2026"
+NMT_PRIVACY_UPDATED = "20 December 2026"   # Android (Google Play), Chef's Club subscription, banners, reminders and push
 
 
 def nmt_privacy(g):
@@ -303,101 +302,96 @@ def nmt_privacy(g):
     body = f"""
 <h1>{escape(n)} &mdash; Privacy Policy</h1>
 <p class="meta">Last updated: {NMT_PRIVACY_UPDATED}</p>
-<p>This policy explains how the game <b>{escape(n)}</b> (&ldquo;the game&rdquo;), published by {DEVELOPER}
-(&ldquo;we&rdquo;, &ldquo;us&rdquo;), handles information. It applies to the game on iPhone, iPad and Mac.</p>
+<p>This policy explains how the game <b>{escape(n)}</b> (&ldquo;the game&rdquo;, also shown as &ldquo;Restaurant Simulator 3D&rdquo;
+and formerly &ldquo;Night Market Tycoon&rdquo;), published by {DEVELOPER} (&ldquo;we&rdquo;, &ldquo;us&rdquo;), handles information.
+It applies to the game on iPhone and iPad (App Store), Mac (Mac App Store) and Android phones and tablets (Google Play).</p>
 
-<div class="card"><b>In short:</b> the game is free and shows ads on iPhone and iPad (optional reward videos, and an occasional
-full-screen ad between restaurant days), served through Unity LevelPlay by ironSource Ads, Google AdMob and Unity Ads. There
-are optional in-app purchases and no accounts. Your progress is stored on your device and, if you use iCloud, in your own
-iCloud account; achievements go to Apple's Game Center. The game asks your age once: players under 13 get no analytics and
-only child-directed ads. With your permission (asked first in the EEA, UK and Switzerland; on by default elsewhere and
-switchable off in <b>Settings &rarr; Analytics</b>) we use <b>Google Analytics for Firebase</b> to see how the game is played
-and measure our own advertising. Ads are <b>not personalised</b> unless you are 16 or older <b>and</b> allow tracking when
-Apple's prompt asks. The Mac version has no ads.</div>
+<div class="card"><b>In short:</b> the game is free, has no accounts and works offline. On phones and tablets it shows ads
+(optional reward videos, occasional full-screen ads and, from level 5, a small banner) served through Unity LevelPlay with
+Unity Ads, ironSource Ads and Google AdMob; the Mac version has no ads. Optional purchases, including the Chef's Club
+subscription and No Ads, are handled by Apple or Google. The game asks your age once: players under 13 get no analytics, no
+push messages and only child-directed ads. With your permission (asked first in the EEA, UK and Switzerland; switchable off
+in Settings &rarr; Analytics) we use Google Analytics for Firebase. Your progress stays on your device (and, on Apple
+devices, in your own iCloud). We do not sell personal information.</div>
 
 <h2>Information stored on your device</h2>
-<p>Your restaurant progress, coins, chosen chef and settings (music, effects and ambience volume, haptics, reduced motion)
-are saved in the game's own storage on your device. They are never sent to us. Deleting the game deletes this copy (your
-iCloud copy, if any, stays in your iCloud until you reset the game or remove it in iCloud settings). If your device backs up apps (for example iCloud Backup), that backup is handled by Apple under Apple's privacy
-policy; we cannot access it.</p>
+<p>Your restaurant progress, cash, chefs, outfits, purchases and settings are saved in the game's own storage on your
+device. They are never sent to us. Deleting the game deletes this copy. If your device backs up apps (iCloud Backup or
+Google's Android backup), that backup is handled by Apple or Google under their privacy policies; we cannot access it.</p>
 
-<h2>iCloud and Game Center (Apple)</h2>
-<p>If you are signed in to iCloud, a copy of your game save is kept in <b>your own iCloud account</b> (Apple's iCloud
-key-value storage) so you can continue after reinstalling or on your other Apple devices. If you use Game Center, your
-achievements and your best-day score are shared with Game Center. Both are Apple services, handled under
-<a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>; we cannot see or access this data. You can turn them
-off in your device's Settings (iCloud, Game Center), and <b>Settings &rarr; Progress &rarr; Reset</b> in the game erases your
-restaurant on all your devices.</p>
+<h2>iCloud and Game Center (iPhone, iPad, Mac)</h2>
+<p>If you are signed in to iCloud, a copy of your save is kept in your own iCloud account so you can continue on your other
+Apple devices. If you use Game Center, your achievements and best-day score are shared with Game Center. Both are Apple
+services under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>; we cannot see this data. The Android
+version has neither: its save stays on the device.</p>
 
 <h2>Your age</h2>
 <p>When the game first starts it asks how old you are (under 13, 13 to 15, or 16 or older). The answer stays on your device
 and decides:</p>
 <ul>
-<li><b>Under 13:</b> no analytics, never the tracking prompt, and every ad request is marked child-directed (COPPA), not
-personalised and limited to the &ldquo;G&rdquo; (general audience) content rating.</li>
+<li><b>Under 13:</b> no analytics, never the tracking prompt, no push messages, and every ad request is marked child-directed
+(COPPA), not personalised and limited to the &ldquo;G&rdquo; content rating.</li>
 <li><b>13 to 15:</b> analytics as described below; ads are not personalised (marked under the age of consent) and rated G.</li>
-<li><b>16 or older:</b> analytics as described below; ads are rated G and personalised only if you allow tracking.</li>
+<li><b>16 or older:</b> analytics as described below; ads are rated G and may be personalised (on iPhone and iPad only if you
+allow tracking; on Android unless you opt out, see below).</li>
 </ul>
 <p>Nothing is measured and no ad is requested until you answer.</p>
 
 <h2>Analytics (Google Analytics for Firebase)</h2>
-<p>To understand how many people play, where new players get stuck and which of our ads on Google bring new players, the
-game uses Google Analytics for Firebase, provided by Google. When analytics is allowed it receives:</p>
+<p>To understand how many people play, where new players get stuck and which of our ads bring new players, the game uses
+Google Analytics for Firebase, provided by Google. When analytics is allowed it receives:</p>
 <ul>
-<li>an app-instance identifier created by Firebase (not your name, email, Apple ID or the advertising identifier);</li>
-<li>device and app information: device model, iOS version, app version, language, country/region (derived from your IP
-address, which Google does not store as such), first-open and session times;</li>
-<li>game events: tutorial steps completed, restaurant level reached, rooms, cookers, crew and upgrades bought, days
-closed and their sales total, "new game" and iCloud restores, purchases (product and price), reward videos watched and the
-estimated value of ads shown.</li>
+<li>an app-instance identifier created by Firebase (not your name, email or account);</li>
+<li>device and app information: device model, operating-system version, app version, language, country/region (derived from
+your IP address, which Google does not store as such), first-open and session times;</li>
+<li>game events: tutorial steps, restaurant level, rooms, cookers, crew and upgrades bought, days closed and their sales, ads
+offered, shown and watched and their estimated value, purchases (product and price), reminder and notification taps.</li>
 </ul>
-<p>We use this to improve the game and to measure our own advertising campaigns (for example, how many installs an ad
-brought). Unless you allow tracking (below), it is not used for personalised advertising and is not combined with data from
-other companies' apps or websites. Google processes this data under its own policy:
-<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its
-services</a>, and keeps detailed event data for 2 months (the Google Analytics default; reports use aggregated counts).</p>
+<p>We use this to improve the game and to measure our own advertising campaigns. Google processes it under
+<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its
+services</a> and keeps detailed event data for 2 months.</p>
 <ul>
 <li><b>EEA, UK and Switzerland:</b> nothing is collected until you choose <b>Allow</b> on the one-time privacy card.</li>
-<li><b>Everywhere:</b> turn it off any time in <b>Settings &rarr; Analytics</b>. Analytics stops on that device.</li>
+<li><b>Everywhere:</b> turn it off any time in <b>Settings &rarr; Analytics</b>.</li>
 </ul>
 
-<h2>Advertising</h2>
-<p>On iPhone and iPad the game shows optional reward videos you choose to watch (for example, to double a day's takings) and,
-from the fourth restaurant day, an occasional full-screen ad as you close a day's summary. Owner's Pass holders never see
-the full-screen ads. All ads are limited to the &ldquo;G&rdquo; content rating.</p>
-<p>Ads are served through <b>Unity LevelPlay</b>, an ad mediation service of Unity Technologies (ironSource), which picks
-each ad from <b>ironSource Ads, Google AdMob and Unity Ads</b>. To deliver and measure ads and prevent fraud, these ad partners
-may collect from your device: IP address (and the approximate location derived from it), device and operating-system
-information, the identifier for vendors (IDFV), ad interactions (for example, whether an ad was shown or tapped) and
-diagnostics. Each processes this under its own policy:
+<h2>Advertising (iPhone, iPad and Android)</h2>
+<p>The game offers reward videos you choose to watch (for example, to double a day's takings), shows an occasional
+full-screen ad at natural breaks (closing a day, after building or upgrading, at most one every 90 seconds and never during a
+purchase) and, from level 5, a banner at the bottom of the screen. No Ads, Owner's Pass and Chef's Club players see no
+full-screen ads or banners. All ads are limited to the &ldquo;G&rdquo; content rating.</p>
+<p>Ads are served through <b>Unity LevelPlay</b> (Unity Technologies), which picks each ad from Unity Ads, ironSource Ads and
+Google AdMob. To deliver and measure ads and prevent fraud, these partners may collect from your device: IP address (and the
+approximate location derived from it), device and operating-system information, device identifiers (on Android the
+advertising ID and the app set ID; on Apple devices the identifier for vendors, and the advertising identifier only if you
+allow tracking), ad interactions and diagnostics. Each processes this under its own policy:
 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity (LevelPlay, ironSource Ads, Unity Ads)</a> and
-<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its
-services</a>. When analytics is on, the game also sends the estimated value of each ad shown (no personal data) to Google
-Analytics for Firebase.</p>
-<ul>
-<li><b>Tracking.</b> If you said you are 16 or older, the game shows Apple's App Tracking Transparency prompt once, after
-your first finished day. Only if you choose <b>Allow</b> do the ad partners receive your device's advertising identifier
-(IDFA), may ads be personalised to your interests, and may Google Analytics share play statistics with Google's advertising
-services to measure which of our ads brought you to the game. Either answer leaves the game the same; change it any time in
-iOS <b>Settings &rarr; Privacy &amp; Security &rarr; Tracking</b>. Players under 16 are never asked.</li>
-<li><b>EEA, UK and Switzerland:</b> Google's consent form asks for your ad choices before the first ad; change them later in
-<b>Settings &rarr; Ad choices</b>.</li>
-</ul>
+<a href="https://policies.google.com/technologies/partner-sites">Google</a>.</p>
+<p><b>Personalised ads.</b> On iPhone and iPad, players 16 or older are shown Apple's App Tracking Transparency prompt once;
+ads are personalised only if you choose Allow (change it in iOS Settings &rarr; Privacy &amp; Security &rarr; Tracking). On
+Android, players 16 or older may get personalised ads; you can opt out at any time in your phone's settings (Settings &rarr;
+Privacy &rarr; Ads: delete or reset your advertising ID). Players under 16 never get personalised ads.</p>
+<p><b>EEA, UK and Switzerland:</b> Google's consent form asks for your ad choices before the first ad; change them later in
+<b>Settings &rarr; Ad choices</b>.</p>
 
-<h2>In-app purchases</h2>
-<p>Purchases (Owner's Pass, Chef Pack, coin packs) are processed by Apple. We never receive your payment details. The App
-Store tells the game which items your Apple ID owns so they can be delivered and restored (product, transaction identifiers
-and dates); this stays on your device and in your iCloud save.</p>
+<h2>Reminders and push notifications</h2>
+<p>If you allow notifications, the game reminds you when your crew's earnings are ready (at most one a day). These reminders
+are created on your device. On Android, allowing notifications also lets us send occasional news and event messages through
+<b>Firebase Cloud Messaging</b> (Google): your device then gets a push token, a random identifier used only to deliver those
+messages. No push token is created for players under 13 or while reminders are off. Turn them off in <b>Settings &rarr;
+Reminders</b> or in your device's notification settings; the token is then deleted.</p>
+
+<h2>Purchases and the Chef's Club subscription</h2>
+<p>Optional purchases (Chef's Club, No Ads, Starter Bundle, Chef Pack and cash packs) are processed by Apple (App Store) or
+Google (Google Play). We never receive your payment details, name or email. The store tells the game which items you own and
+whether your Chef's Club subscription is active (product, transaction identifiers and dates) so they can be delivered and
+restored; this stays on your device (and, on Apple devices, your iCloud save). Manage or cancel the subscription in your
+Apple ID settings or in Google Play &rarr; Payments &amp; subscriptions.</p>
 
 <h2>Information we do not collect</h2>
 <p>We do not collect your name, email address, phone number, contacts, photos, precise location, health data or browsing
-history, and we do not sell personal information. If you allow tracking, our ad partners may use your advertising identifier
-for personalised ads, which some US state laws treat as &ldquo;sharing&rdquo; for cross-context behavioural advertising; you can
-stop this at any time by turning tracking off in iOS Settings.</p>
-
-<h2>Controllers and local multiplayer</h2>
-<p>Local co-op uses game controllers connected to your device. Controller input is used only to play and is not stored
-or transmitted.</p>
+history, and we do not sell personal information. Personalised ads (described above) may count as &ldquo;sharing&rdquo; under some US
+state laws; you can stop them as described in Advertising.</p>
 
 <h2>Contacting support</h2>
 <p>If you email us, we receive your email address and whatever you write, and use it only to answer you. We delete support
@@ -405,17 +399,21 @@ emails when they are no longer needed.</p>
 
 <h2>Children</h2>
 <p>The game is suitable for all ages but is not directed at children under 13. Players who say they are under 13 get no
-analytics, are never asked about tracking, and only see child-directed, non-personalised ads rated G. If you believe a child
-has sent us personal information (for example by email), contact us and we will delete it.</p>
+analytics and no push messages, are never asked about tracking, and only see child-directed, non-personalised ads rated G. If
+you believe a child has sent us personal information, contact us and we will delete it.</p>
 
-<h2>Your rights</h2>
+<h2>Data security and retention</h2>
+<p>Data sent to Google and Unity is encrypted in transit (HTTPS). Analytics event data is kept for 2 months; your save stays on
+your device until you reset or delete the game.</p>
+
+<h2>Your rights and deleting your data</h2>
 <p>Depending on where you live (for example under the GDPR, UK GDPR, CCPA/CPRA or India's DPDP Act) you may have the right to
-access, correct or delete personal information, to object to or restrict processing, and to withdraw consent. You can
-withdraw analytics consent at any time in <b>Settings &rarr; Analytics</b>, change ad choices in <b>Settings &rarr; Ad
-choices</b> (EEA, UK, Switzerland) or tracking in iOS Settings, reset your game in <b>Settings &rarr; Progress &rarr;
-Reset</b>, or delete the game. Analytics data is not linked to your identity, so to ask Google to delete it, email us the
-approximate date you played and your device model and we will request deletion of that app instance. Email
-<a href="mailto:{EMAIL}">{EMAIL}</a>; we answer within 30 days. You may also complain to your local data-protection authority.</p>
+access, correct or delete personal information, to object to or restrict processing, and to withdraw consent. In the game:
+<b>Settings &rarr; Analytics</b> (analytics), <b>Settings &rarr; Ad choices</b> (EEA, UK, Switzerland), <b>Settings &rarr;
+Reminders</b> (reminders and push), <b>Settings &rarr; Progress &rarr; Reset</b> (your restaurant). Deleting the game removes
+everything stored on the device. Analytics data is not linked to your identity; to ask us to request its deletion from Google,
+email us the approximate dates you played and your device model. Email <a href="mailto:{EMAIL}">{EMAIL}</a>; we answer within 30
+days. You may also complain to your local data-protection authority.</p>
 
 <h2>Changes</h2>
 <p>If a future version changes how information is handled, we will update this page and the date above before that version
@@ -434,21 +432,29 @@ def nmt_terms(g):
 <p class="meta">Last updated: {NMT_UPDATED}</p>
 <p>These terms apply to the game <b>{escape(n)}</b> published by {DEVELOPER}. If you downloaded the game from the Apple App
 Store, Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User
-License Agreement</a> also applies; if anything here conflicts with it, Apple's agreement wins for the App Store version.</p>
+License Agreement</a> also applies; if you downloaded it from Google Play, the
+<a href="https://play.google/intl/en_us/about/play-terms/">Google Play Terms of Service</a> also apply.</p>
 <h2>Licence</h2>
 <p>We give you a personal, non-transferable, revocable licence to download and play the game for non-commercial purposes.
 Do not copy, modify, reverse engineer, resell or exploit the game.</p>
 <h2>Purchases</h2>
-<p>The game is free. It shows ads on iPhone and iPad and offers optional in-app purchases (Owner's Pass, Chef Pack and coin
-packs), processed by Apple under the App Store's terms; Restore Purchases is in the Shop. Nothing for sale is needed to finish
-the game. Coins have no cash value and cannot be exchanged for money.</p>
+<p>The game is free. It shows ads on phones and tablets and offers optional in-app purchases (Chef's Club, No Ads, Starter
+Bundle, Chef Pack and cash packs), processed by Apple or Google under their store terms; Restore purchases is in the Shop.
+Nothing for sale is needed to finish the game. In-game cash has no real-world value and cannot be exchanged for money.</p>
+<h2>Chef's Club subscription</h2>
+<p>Chef's Club gives no ads, double cash on every sale and a daily cash gift while it is active. It is offered monthly or
+yearly; the yearly plan may start with a free trial for new subscribers. Payment is charged to your Apple ID or Google Play
+account when you confirm (or when the trial ends) and the subscription <b>renews automatically</b> at the same price for the
+same period unless you cancel at least 24 hours before the end of the current period. Cancel or change plans in your Apple ID
+settings (App Store) or in Google Play &rarr; Payments &amp; subscriptions. Cancelling stops future renewals; the club stays
+active until the end of the paid period. Refunds follow Apple's or Google's refund policies.</p>
 <h2>Availability and changes</h2>
 <p>We may update the game or change its content. To the extent the law allows, the game is provided &ldquo;as is&rdquo; and we
 are not liable for indirect or consequential losses. Nothing in these terms limits rights you have under consumer-protection
 law.</p>
 <h2>Credits</h2>
-<p>The game uses third-party assets released under CC0 and the SIL Open Font License (Poly Haven, Kenney, BigSoundBank,
-OpenGameArt, Google Fonts); full credits are in the game.</p>
+<p>The game uses third-party assets released under CC0 and the SIL Open Font License (Poly Haven, Kenney, Quaternius, Poly
+Pizza, Freesound, BigSoundBank, OpenGameArt, Google Fonts); full credits are in the game.</p>
 <h2>Privacy</h2>
 <p>See the <a href="/{g['slug']}/privacy.html">{escape(n)} Privacy Policy</a>.</p>
 <h2>Contact</h2>
@@ -466,33 +472,34 @@ two working days. Please include your device model and what happened.</p>
 <h2>Frequently asked questions</h2>
 <h3>How do I play?</h3>
 <p>Drag anywhere on the screen to walk (or use a controller). Everything else happens when you walk up to it: stand at a
-cooker to pick up food, at the counter to serve, near cash to collect it, and on a glowing pad to build. The brightest pad
-is always the best next step.</p>
-<h3>How do I play with friends?</h3>
-<p>Connect up to four game controllers to your iPhone, iPad or Mac, then choose the number of chefs in <b>Settings &rarr;
-Local chefs</b>.</p>
+cooker to pick up food, at the counter to serve, near cash to collect it, and on a glowing pad to build. The arrow always
+points to the best next step.</p>
 <h3>Is my progress saved?</h3>
-<p>Yes, automatically. If you are signed in to iCloud, your restaurant is also kept in your iCloud, so after reinstalling
-or on a new iPhone, iPad or Mac with the same Apple ID the game continues where you left off. <b>Settings &rarr; Progress</b>
-shows where it is saved.</p>
-<h3>My progress didn't come back after reinstalling.</h3>
-<p>Check that you are signed in to iCloud with the same Apple ID and that iCloud is allowed for apps (Settings &rarr; [your
-name] &rarr; iCloud). Open the game, wait a few seconds on the main menu, and it restores automatically. Still missing?
-Email us with your device model.</p>
+<p>Yes, automatically, on your device. On iPhone, iPad and Mac it is also kept in your iCloud, so the game continues on your
+other Apple devices. The Android version saves on the phone or tablet only, so uninstalling the game deletes the
+restaurant.</p>
 <h3>How do I start over?</h3>
-<p>Tap <b>New game</b> on the main menu, or <b>Settings &rarr; Progress &rarr; Reset</b>. This erases your restaurant on all your
-devices that share the same iCloud account.</p>
-<h3>Achievements and leaderboard</h3>
-<p>Sign in to Game Center in your device's Settings to earn achievements and post your best day's sales.</p>
+<p>Tap <b>New game</b> on the main menu, or <b>Settings &rarr; Progress &rarr; Reset</b>.</p>
 <h3>Are there ads or purchases?</h3>
-<p>The game is free. On iPhone and iPad it offers optional reward videos and shows an occasional ad as you close a day; the
-Owner's Pass removes those ads and doubles your cash. Purchases are optional and Restore Purchases is in the Shop. Players
-of the earlier paid version keep the Owner's Pass and Chef Pack for free.</p>
+<p>The game is free. On phones and tablets it offers optional reward videos, shows an occasional ad at natural breaks and a
+banner from level 5. <b>No Ads</b> removes the ad breaks and banners for good; the <b>Chef's Club</b> subscription removes
+them and adds double cash and a daily gift. Purchases are optional.</p>
+<h3>I bought something and don't have it (or I have a new device).</h3>
+<p>Open the <b>Shop</b> and tap <b>Restore purchases</b>, signed in to the same Apple ID or Google account you bought with.
+Subscriptions come back automatically when the game starts.</p>
+<h3>How do I cancel the Chef's Club?</h3>
+<p><b>iPhone/iPad:</b> Settings &rarr; [your name] &rarr; Subscriptions. <b>Android:</b> Google Play &rarr; profile picture
+&rarr; Payments &amp; subscriptions &rarr; Subscriptions. The club stays active until the end of the period you paid for.</p>
+<h3>How do I turn reminders or notifications off?</h3>
+<p>Switch off <b>Settings &rarr; Reminders</b> in the game, or turn off notifications for the game in your device's settings.</p>
 <h3>How do I turn analytics off?</h3>
 <p>Open <b>Settings &rarr; Analytics</b> and switch it off. Details are in the <a href="/{g['slug']}/privacy.html">Privacy Policy</a>.</p>
+<h3>How do I delete my data?</h3>
+<p>Use <b>Settings &rarr; Progress &rarr; Reset</b> or delete the game; the game has no account and keeps no data on our
+servers. See <a href="/{g['slug']}/privacy.html">Your rights</a> for analytics data.</p>
 <h3>The game feels slow or my device is warm.</h3>
 <p>The game adjusts its resolution automatically to keep running smoothly. Closing other apps and turning on
-<b>Settings &rarr; Reduced motion</b> also helps.</p>
+<b>Settings &rarr; Less motion</b> also helps.</p>
 """
     page(f"{g['slug']}/support.html", f"{n} Support", body, g)
 
